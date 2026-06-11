@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Personal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+         <h1>Biblioteca Personal</h1>
+
+         <nav class="navegacion">
+            <a href="#">Nuevo Libro</a>
+            <a href="#">Mis Libros</a>
+         </nav>
+    </header>
+
+    <div class="formulario">
+        <form action="">
+            <fieldset>
+                <legend>Nuevo Libro</legend>
+
+                <div class="campo">
+                    <label for="">Titulo:</label>
+                    <input class="input" type="text" id="titulo">
+                </div>
+                
+                <div class="campo">
+                    <label for="">Autor:</label>
+                    <input class="input" type="text" id="autor">
+                </div>
+
+                <div class="campo">
+                    <label for="">Leido:</label>
+                    <select name="leido" id="leido">
+                        <option value="leido">Si</option>
+                        <option value="noLeido">No</option>
+                    </select>
+                </div>
+
+                <div class="alinear-derecha">
+                    <input class="boton" type="submit" value="Agregar" onclick="agregar()">
+                </div>
+
+            </fieldset>
+        </form>
+    </div>
+
+    <section class="filtros">
+        <div class="filtro">
+            <button class="boton" onclick="filtrar('todos')">Mostrar Todos</button>
+            <button class="boton" onclick="filtrar('leido')">Leidos</button>
+            <button class="boton" onclick="filtrar('no-leido')">No Leidos</button>
+        </div>
+
+        <div>
+            <label class="buscar" for="">Buscar:</label>
+            <input type="text" id="input-buscar">
+        </div>
+    </section>
+
+    <section class="contador">
+        <p>Total de libros: <span id="todos"></span></p>
+        <p>Leidos: <span id="leidos"></span></p>
+        <p>No Leidos: <span id="no-leidos"></span></p>
+    </section>
+    
+    <section class="libros" id="libros">
+        
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

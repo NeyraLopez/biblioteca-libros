@@ -1,0 +1,215 @@
+
+:root{
+    --fuentePrincipal: "Inter", sans-serif;
+    --fuenteSecundaria: "Playfair Display", serif;
+    --fondo: #F7F3EE;
+    --card: #FFFDF9;
+    --textoPrincipal: #2B2111;
+    --textoSecundario: #6B5B4D;
+    --primario: #8B5E3C;
+    --primarioHover: #744B2E;
+    --acento: #C56E4A;
+    --bordes: #D9CFC3;
+    --leido: #4F7A5B;
+}
+
+
+/*globales*/
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+*,*::before,*::after{
+    box-sizing: inherit;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo);
+}
+
+h1,h2,h3{
+    font-family: var(--fuenteSecundaria);
+}
+
+.boton{
+    font-weight: 700;
+    background-color: var(--primario);
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--card);
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.boton:hover{
+    background-color: var(--primarioHover);
+}
+
+
+/*Utilidades*/
+.alinear-derecha{
+    display: flex;
+    justify-content: end;
+}
+
+/*header*/
+header{
+    background-color: var(--primario);
+    color: var(--card);
+    font-family: var(--fuenteSecundaria);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+/*navegador*/
+.navegacion{
+    display: flex;
+    gap: 2rem;
+}
+
+.navegacion a{
+    font-size: 1.8rem;
+    color: var(--card);
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+.navegacion a:hover{
+    background-color: var(--acento);
+    border-radius: 0.5rem;
+}
+/*Formulario-agregar*/
+
+form{
+    color: var(--card);
+    font-size: 1.8rem;
+    font-family: var(--fuenteSecundaria);
+    background-color: var(--acento);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin: 2rem;
+    display: inline-block;
+}
+fieldset{
+    border: none;
+    display: block;
+}
+
+legend{
+    font-family: var(--fuentePrincipal);
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+input{
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    border: var(--bordes) solid 1px;
+}
+
+select, option{
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    border: var(--bordes) solid 1px;
+}
+
+.formulario{
+    background-image: url(../img/formImage.png);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+}
+
+.campo{
+    margin-bottom: 1.5rem;
+}
+
+/*Cards Libros*/
+.libros{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2rem;;
+}
+
+.libro{
+    background-color: var(--card);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+}
+
+.libro h2{
+    font-size: 2rem;
+}
+
+.libro p{
+    font-size: 1.8rem;
+}
+
+.leido{
+    background-color: var(--leido);
+    color: var(--card);
+}
+
+.no-leido{
+    background-color: var(--textoSecundario);
+    color: var(--card);
+}
+
+.btnEliminar{
+    background-color: var(--acento);
+    color: var(--card);
+}
+
+.card-crud{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Filtros y busqueda*/
+.filtros{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem;
+}
+
+.filtro{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.filtro button{
+    margin-top: 0;
+}
+
+.buscar{
+    font-size: 1.8rem;
+    font-family: var(--fuentePrincipal);
+    color: var(--textoSecundario);
+}
+
+/*Contador*/
+.contador{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+.contador p, span{
+    color: var(--textoPrincipal);
+    font-size: 1.8rem;
+    font-family: var(--fuentePrincipal);
+}
